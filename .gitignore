@@ -1,0 +1,36 @@
+# Uploaded files (don't commit user uploads)
+uploads/certificates/*
+uploads/resumes/*
+uploads/profile_pictures/*
+
+# Keep the directories but ignore contents
+!uploads/certificates/.gitkeep
+!uploads/resumes/.gitkeep
+!uploads/profile_pictures/.gitkeep
+
+# Environment variables (if you create a .env file later)
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+error_log
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Vendor (if using Composer)
+vendor/
+composer.lock

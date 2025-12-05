@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php:*)",
+      "Bash(del \"C:\\xampp\\htdocs\\tesda-alumni-tracker\\database_update.sql\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
